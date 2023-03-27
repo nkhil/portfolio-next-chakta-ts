@@ -10,12 +10,12 @@ export default function Hero() {
           textAlign={'center'}
           marginBottom={{ base: '2', md: '3' }}
         >
-          Hi, I'm Nikhil
+          { "Hi, I'm Nikhil" }
         </Heading>
 
         <Container maxWidth={{ base: '500px', md: '600px' }}>
           <Text textAlign={'center'} fontSize={{ base: 'md', md: 'xl' }}>
-            I'm a software developer who likes making things.
+            { "I'm a software engineer who likes making things." }
           </Text>
         </Container>
 

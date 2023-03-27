@@ -16,8 +16,8 @@ export default function ProjectsSection({ projects }: { projects: Array<ProjectT
       <Heading
         textAlign={'center'}
         marginBottom={{
-          base: '6',
-          md: '6',
+          base: '1',
+          md: '2',
         }}
       >
         Projects
@@ -28,17 +28,15 @@ export default function ProjectsSection({ projects }: { projects: Array<ProjectT
         fontSize={{ base: 'md', md: 'lg' }}
         marginBottom={{ base: '10' }}
       >
-        Here are some things I've made
+        { "Here are some things I've made" }
       </Text>
 
       <SimpleGrid
-        // spacing={3}
         templateColumns={{
           base: 'inherit',
           md: 'inherit',
           lg: 'repeat(auto-fill, 250px)',
         }}
-        // autoFlow={'row'}
         justifyContent={'space-evenly'}
         templateRows={'auto'}
         gap={'40px'}

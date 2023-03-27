@@ -3,15 +3,9 @@ import {
   Heading,
   Text,
   Card,
-  CardHeader,
-  CardBody,
   Stack,
-  CardFooter,
-  SimpleGrid,
   Button,
-  Spacer,
 } from '@chakra-ui/react'
-import { theme } from '../pages/theme'
 
 import type { Project } from '../data/projects'
 
@@ -20,12 +14,13 @@ export default function Project(
   return (
     <Card
       width={'300px'}
+      minHeight={'200px'}
       backgroundColor={'#19191B'}
       borderRadius={5}
-      // border={'1px solid #6FCF97'} 'green'
-      border={'1px solid #494949'}
+      border={'1px solid #2c2c2c'} 
       color={'#fff'}
       paddingY={'15px'}
+      position={'relative'}
     >
       <Stack
         marginY='6'
@@ -34,7 +29,8 @@ export default function Project(
       >
         <Heading
           fontWeight={'bold'}
-          size='sm'
+          size='md'
+          lineHeight={'1.5'}
         >
           { project.title }
         </Heading>
@@ -47,12 +43,21 @@ export default function Project(
           { project.description }
         </Text>
 
-        <Flex flexDirection={'row'} gap={2} marginBottom={'50px'}>
+        <Flex
+          flexWrap={'wrap'}
+          gap={3}
+          marginBottom={'50px'}
+          marginTop={'1rem'}
+          position={'absolute'}
+          bottom={'1.5rem'}
+          left={'15px'}
+        >
           <Button
             colorScheme='gray'
             variant='outline'
             size='xs'
-            width={'16'}
+            width={'18'}
+            _hover={{ bg: '#6FCF97', color: '#000', border: '1px solid #6FCF97' }}
           >
             Article
           </Button>
@@ -60,7 +65,8 @@ export default function Project(
             colorScheme='gray'
             variant='outline'
             size='xs'
-            width={'16'}
+            width={'17'}
+            _hover={{ bg: '#6FCF97', color: '#000', border: '1px solid #6FCF97' }}
           >
             Source
           </Button>
