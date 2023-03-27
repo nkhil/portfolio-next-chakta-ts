@@ -1,6 +1,14 @@
-import { Stack, Flex, Heading, Text, Link } from '@chakra-ui/react'
+import { Flex, Text, Link } from '@chakra-ui/react'
+import NextLink from 'next/link'
 
-export default function Navbar() {
+export enum NavItem {
+  Home,
+  Projects,
+  Blog,
+  Content
+}
+
+export default function Navbar({ activeItem }: { activeItem: NavItem }) {
   return (
     <>
       <Flex
@@ -41,19 +49,21 @@ export default function Navbar() {
               md: 'inherit',
             }}
           >
-            <Text
-              fontFamily={'logo'}
-              fontWeight={'medium'}
-              fontSize={'3xl'}
-              paddingLeft={'10'}
-              marginRight={'auto'}
-              display={{
-                base: 'none',
-                md: 'inherit',
-              }}
-            >
-              N
-            </Text>
+            <NextLink href='/' passHref>
+              <Text
+                fontFamily={'logo'}
+                fontWeight={'medium'}
+                fontSize={'3xl'}
+                paddingLeft={'10'}
+                marginRight={'auto'}
+                display={{
+                  base: 'none',
+                  md: 'inherit',
+                }}
+              >
+                {"N"}
+              </Text>
+            </NextLink>
           </Link>
           <Flex
             flexDirection={'row'}
@@ -63,10 +73,29 @@ export default function Navbar() {
               md: '20px',
             }}
           >
-            <Link _hover={{ borderBottom: '1px solid #fff'}}>Home</Link>
-            <Link _hover={{ borderBottom: '1px solid #fff'}}>Projects</Link>
-            <Link _hover={{ borderBottom: '1px solid #fff'}}>Blog</Link>
-            <Link _hover={{ borderBottom: '1px solid #fff'}}>Contact</Link>
+            <NextLink href='/' passHref>
+              <Text
+                borderBottom={activeItem === NavItem.Home ? '2px solid #6FCF97' : '1px solid transparent' }
+                paddingBottom={'5px'}
+                fontWeight={'bold'}
+                _hover={{ borderBottom: '2px solid #6FCF97', color: '#6FCF97' }}
+              >
+                Home
+              </Text>
+              
+            </NextLink>
+            <NextLink href='/projects' passHref>
+              <Text
+                borderBottom={activeItem === NavItem.Projects ? '2px solid #6FCF97' : '1px solid transparent' }
+                paddingBottom={'5px'}
+                fontWeight={'bold'}
+                _hover={{ borderBottom: '1px solid #6FCF97', color: '#6FCF97'}}
+              >
+                Projects
+              </Text>
+            </NextLink>
+            <Link paddingBottom={'5px'} fontWeight={'bold'} _hover={{ borderBottom: '1px solid #6FCF97', color: '#6FCF97' }}>Blog</Link>
+            <Link paddingBottom={'5px'} fontWeight={'bold'} _hover={{ borderBottom: '1px solid #6FCF97', color: '#6FCF97' }}>Contact</Link>
           </Flex>
         </Flex>
 

@@ -1,9 +1,11 @@
-import { Container, Center, Flex, Button, SimpleGrid, Heading, Text } from '@chakra-ui/react'
+import { Container, Center, Button, SimpleGrid, Heading, Text } from '@chakra-ui/react'
 
 import Project from './Project'
 import type { Project as ProjectType } from '../data/projects'
+import { useRouter } from 'next/router'
 
 export default function ProjectsSection({ projects }: { projects: Array<ProjectType> }) {
+  const router = useRouter()
   return (
     <Container
       marginTop={{
@@ -50,6 +52,7 @@ export default function ProjectsSection({ projects }: { projects: Array<ProjectT
       
       <Center marginTop={'10'}>
         <Button
+          onClick={() => router.push('/projects')}
           colorScheme='green'
           variant='outline'
           size='lg'

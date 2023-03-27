@@ -4,9 +4,12 @@ import MainContainer from '@/components/MainContainer'
 import ProjectsSection from '@/components/ProjectSection'
 import ArticlesSection from '@/components/ArticlesSection'
 import Navbar from '@/components/Navbar'
+import LinksSection from '../components/LinksSection'
+import Footer from '@/components/Footer'
 
 import { featuredProjects, type Project } from '../data/projects'
 import { featuredBlogPosts, type BlogPost } from '@/data/blog'
+import { NavItem } from '@/components/Navbar'
 
 export default function Home({ projects, blogPosts }: { projects: Array<Project>, blogPosts: Array<BlogPost> }) {
   return (
@@ -28,10 +31,12 @@ export default function Home({ projects, blogPosts }: { projects: Array<Project>
       </Head>
 
       <MainContainer>
-        <Navbar />
+        <Navbar activeItem={NavItem.Home} />
         <Hero />
         <ProjectsSection projects={projects} />
         <ArticlesSection blogPosts={blogPosts}/>
+        <LinksSection />
+        <Footer />
       </MainContainer>
     </>
   )

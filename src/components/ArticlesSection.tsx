@@ -2,6 +2,7 @@ import {
   Container,
   Heading,
   Text,
+  Link,
   List,
   ListItem,
   Center,
@@ -51,7 +52,12 @@ export default function ArticlesSection({ blogPosts }: { blogPosts: Array<BlogPo
             borderBottom={'1px solid #fff'}
             listStyleType='none'
           >
-            {p.title}
+            <Link
+              href={p.path} 
+              _hover={{ textDecoration: 'none', color: '#6FCF97' }}
+            >
+              {p.title}
+            </Link>
           </ListItem>
         ))}
       </List>
