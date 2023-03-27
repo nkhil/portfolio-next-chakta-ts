@@ -9,8 +9,10 @@ import {
   Button,
 } from '@chakra-ui/react'
 import type { BlogPost } from '../data/blog'
+import { useRouter } from 'next/router'
 
 export default function ArticlesSection({ blogPosts }: { blogPosts: Array<BlogPost> }) {
+  const router = useRouter()
   return (
     <Container
       marginTop={{
@@ -51,6 +53,7 @@ export default function ArticlesSection({ blogPosts }: { blogPosts: Array<BlogPo
             paddingBottom={'15px'}
             borderBottom={'1px solid #fff'}
             listStyleType='none'
+            key={p.id}
           >
             <Link
               href={p.path} 
@@ -64,6 +67,7 @@ export default function ArticlesSection({ blogPosts }: { blogPosts: Array<BlogPo
 
       <Center marginTop={'10'}>
         <Button
+          onClick={() => router.push('/blog')}
           colorScheme='green'
           variant='outline'
           size='lg'
