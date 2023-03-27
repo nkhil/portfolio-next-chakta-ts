@@ -3,6 +3,7 @@ import { ChakraProvider } from '@chakra-ui/react'
 import { theme } from './theme'
 
 import '@fontsource/space-mono'
+import "@fontsource/press-start-2p"
 
 export default function App({ Component, pageProps }: AppProps) {
   return (

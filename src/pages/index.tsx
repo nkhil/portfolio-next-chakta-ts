@@ -2,9 +2,13 @@ import Head from 'next/head'
 import Hero from '../components/Hero'
 import MainContainer from '@/components/MainContainer'
 import ProjectsSection from '@/components/ProjectSection'
-import { featuredProjects, type Project } from '../data/projects'
+import ArticlesSection from '@/components/ArticlesSection'
+import Navbar from '@/components/Navbar'
 
-export default function Home({ projects }: { projects: Array<Project> }) {
+import { featuredProjects, type Project } from '../data/projects'
+import { featuredBlogPosts, type BlogPost } from '@/data/blog'
+
+export default function Home({ projects, blogPosts }: { projects: Array<Project>, blogPosts: Array<BlogPost> }) {
   return (
     <>
       <Head>
@@ -23,11 +27,12 @@ export default function Home({ projects }: { projects: Array<Project> }) {
         />
       </Head>
 
-        <MainContainer>
-          <Hero />
-          <ProjectsSection projects={projects} />
-        </MainContainer>
-
+      <MainContainer>
+        <Navbar />
+        <Hero />
+        <ProjectsSection projects={projects} />
+        <ArticlesSection blogPosts={blogPosts}/>
+      </MainContainer>
     </>
   )
 }
@@ -36,6 +41,7 @@ export async function getServerSideProps() {
   return {
     props: {
       projects: featuredProjects,
+      blogPosts: featuredBlogPosts,
     },
   }
 }

@@ -1,4 +1,4 @@
-import { Container, SimpleGrid, Heading, Text } from '@chakra-ui/react'
+import { Container, Center, Flex, Button, SimpleGrid, Heading, Text } from '@chakra-ui/react'
 
 import Project from './Project'
 import type { Project as ProjectType } from '../data/projects'
@@ -39,7 +39,7 @@ export default function ProjectsSection({ projects }: { projects: Array<ProjectT
         }}
         justifyContent={'space-evenly'}
         templateRows={'auto'}
-        gap={'40px'}
+        gap={'20px'}
       >
 
         {projects.map(project => (
@@ -47,7 +47,17 @@ export default function ProjectsSection({ projects }: { projects: Array<ProjectT
         ))}
 
       </SimpleGrid>
-
+      
+      <Center marginTop={'10'}>
+        <Button
+          colorScheme='green'
+          variant='outline'
+          size='lg'
+          _hover={{ bg: '#6FCF97', color: '#000', border: '1px solid #6FCF97' }}
+        >
+          See all projects
+        </Button>
+      </Center>
 
     </Container>
   )

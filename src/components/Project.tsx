@@ -13,11 +13,12 @@ export default function Project(
   { project }:{ project: Project }) {
   return (
     <Card
-      width={'300px'}
+      width={'290px'}
       minHeight={'200px'}
       backgroundColor={'#19191B'}
       borderRadius={5}
-      border={'1px solid #2c2c2c'} 
+      border={'1px solid #2c2c2c'}
+      _hover={{ border: '1px solid #6FCF97' }}
       color={'#fff'}
       paddingY={'15px'}
       position={'relative'}
@@ -52,24 +53,41 @@ export default function Project(
           bottom={'1.5rem'}
           left={'15px'}
         >
-          <Button
-            colorScheme='gray'
-            variant='outline'
-            size='xs'
-            width={'18'}
-            _hover={{ bg: '#6FCF97', color: '#000', border: '1px solid #6FCF97' }}
-          >
-            Article
-          </Button>
-          <Button
-            colorScheme='gray'
-            variant='outline'
-            size='xs'
-            width={'17'}
-            _hover={{ bg: '#6FCF97', color: '#000', border: '1px solid #6FCF97' }}
-          >
-            Source
-          </Button>
+          {
+            project.articleUrl && <Button
+              colorScheme='gray'
+              variant='outline'
+              size='xs'
+              width={'18'}
+              _hover={{ bg: '#6FCF97', color: '#000', border: '1px solid #6FCF97' }}
+            >
+              Article
+            </Button>
+          
+          }
+          {
+            project.sourceUrl && <Button
+              colorScheme='gray'
+              variant='outline'
+              size='xs'
+              width={'17'}
+              _hover={{ bg: '#6FCF97', color: '#000', border: '1px solid #6FCF97' }}
+            >
+              Source
+            </Button>
+          }
+          {
+            project.demoUrl && <Button
+              colorScheme='gray'
+              variant='outline'
+              size='xs'
+              width={'17'}
+              _hover={{ bg: '#6FCF97', color: '#000', border: '1px solid #6FCF97' }}
+            >
+              Demo
+            </Button>
+          }
+          
         </Flex>
 
       </Stack>
