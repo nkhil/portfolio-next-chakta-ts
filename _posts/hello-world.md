@@ -15,12 +15,25 @@ Venenatis cras sed felis eget velit. Consectetur libero id faucibus nisl tincidu
 
 ## This is some code
 
-```js
-const a = [1, 2, 3, 4, 5]
+~~~ts
+import { Container } from '@chakra-ui/react'
+import { ReactNode } from 'react'
 
-a.reduce((acc, el) => acc + el, 0)
+export default function MainContainer(props: { children: ReactNode }) {
+  return (
+    <>
+      <Container
+        maxWidth={'950px'}
+        padding={0}
+      >
 
-```
+        { props.children }
+
+      </Container>
+    </>
+  )
+}
+~~~
 
 ## Lorem Ipsum
 

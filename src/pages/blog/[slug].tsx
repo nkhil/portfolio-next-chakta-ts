@@ -67,7 +67,7 @@ export default function Blog({ post, morePosts, preview }: Props) {
               {post.title}
             </Heading>
           </Flex>
-          <BlogContent content={post.content} />
+          <BlogContent markdown={post.content}/>
           <Footer />
         </MainContainer>
       </>
@@ -90,7 +90,7 @@ export async function getStaticProps({ params }: Params) {
     'ogImage',
     'coverImage',
   ])
-  const content = await markdownToHtml(post.content || '')
+  const content = post.content || ''
 
   return {
     props: {
