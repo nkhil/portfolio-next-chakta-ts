@@ -8,7 +8,7 @@ export enum NavItem {
   Content
 }
 
-export default function Navbar({ activeItem }: { activeItem: NavItem }) {
+export default function Navbar({ activeItem }: { activeItem?: NavItem }) {
   return (
     <>
       <Flex

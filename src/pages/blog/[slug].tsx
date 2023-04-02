@@ -56,7 +56,7 @@ export default function Blog({ post, morePosts, preview }: Props) {
           />
         </Head>
         <MainContainer>
-          <Navbar activeItem={NavItem.Blog} />
+          <Navbar />
           <Flex
             flexDirection={'row'}
             justifyContent={'center'}
