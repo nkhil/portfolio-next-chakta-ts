@@ -74,7 +74,7 @@ export default function Navbar({ activeItem }: { activeItem?: NavItem }) {
           >
             <NextLink href='/' passHref>
               <Text
-                borderBottom={activeItem === NavItem.Home ? '5px solid #6FCF97' : '1px solid transparent' }
+                borderBottom={activeItem === NavItem.Home ? '5px solid #6FCF97' : '5px solid transparent' }
                 paddingBottom={'5px'}
                 fontWeight={'bold'}
                 _hover={{ borderBottom: '5px solid #6FCF97', color: '#6FCF97' }}
@@ -85,7 +85,7 @@ export default function Navbar({ activeItem }: { activeItem?: NavItem }) {
             </NextLink>
             <NextLink href='/projects' passHref>
               <Text
-                borderBottom={activeItem === NavItem.Projects ? '5px solid #6FCF97' : '1px solid transparent' }
+                borderBottom={activeItem === NavItem.Projects ? '5px solid #6FCF97' : '5px solid transparent' }
                 paddingBottom={'5px'}
                 fontWeight={'bold'}
                 _hover={{ borderBottom: '5px solid #6FCF97', color: '#6FCF97'}}
@@ -96,7 +96,7 @@ export default function Navbar({ activeItem }: { activeItem?: NavItem }) {
 
             <NextLink href='/blog' passHref>
               <Text
-                borderBottom={activeItem === NavItem.Blog ? '5px solid #6FCF97' : '1px solid transparent' }
+                borderBottom={activeItem === NavItem.Blog ? '5px solid #6FCF97' : '5px solid transparent' }
                 paddingBottom={'5px'}
                 fontWeight={'bold'}
                 _hover={{ borderBottom: '5px solid #6FCF97', color: '#6FCF97'}}
