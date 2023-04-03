@@ -20,7 +20,7 @@ import ReactMarkdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
 import rehypeRaw from 'rehype-raw'
 import {Prism as SyntaxHighlighter} from 'react-syntax-highlighter'
-import { nightOwl } from 'react-syntax-highlighter/dist/cjs/styles/prism'
+import { coldarkDark } from 'react-syntax-highlighter/dist/cjs/styles/prism'
 import { CodeProps } from "react-markdown/lib/ast-to-react"
 
 export default function BlogContent({ markdown }: { markdown: string }) {
@@ -35,13 +35,20 @@ export default function BlogContent({ markdown }: { markdown: string }) {
           h1: Heading,
           h2: (props) => <Heading my={6} size="lg" {...props} />,
           h3: (props) => <Heading my={4} size="md" {...props} />,
-          p: (props) => <Text my={4} color={'textColor'} {...props} />,
+          p: (props) => <Text my={4} lineHeight={'180%'} fontSize={'lg'} color={'textColor'} {...props} />,
           ul: (props) => <UnorderedList my={4} {...props} />,
           ol: (props) => <OrderedList my={4} {...props} />,
           li: ListItem,
           hr: Divider,
           a: (props) => (
-            <Link href={props.href} color={'brand.50'} isExternal>
+            <Link
+              paddingBottom={'2px'}
+              borderBottom={'1px solid #fff'}
+              href={props.href}
+              color={'brand.50'}
+              isExternal
+              _hover={{ textDecoration: 'none', color: '#6FCF97', borderBottom: 'none' }}
+            >
               {props.children}
             </Link>
           ),
@@ -63,7 +70,7 @@ export default function BlogContent({ markdown }: { markdown: string }) {
                 language={match[1]}
                 PreTag="div"
                 {...props}
-                style={nightOwl}
+                style={coldarkDark}
               >
                 {String(children).replace(/\n$/, '')}
               </SyntaxHighlighter>

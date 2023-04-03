@@ -2,7 +2,6 @@ import Head from 'next/head'
 import { useRouter } from 'next/router'
 import ErrorPage from 'next/error'
 import { getAllPosts, getPostBySlug } from '@/lib/lib'
-import markdownToHtml from '@/lib/markdown-to-html'
 import {
   Flex,
   Heading,
@@ -11,6 +10,7 @@ import BlogContent from '@/components/BlogContent'
 import Navbar, { NavItem } from '@/components/Navbar'
 import MainContainer from '@/components/MainContainer'
 import Footer from '@/components/Footer'
+import { DirectoryType } from '@/lib/lib'
 
 type PostType = {
   slug: string
@@ -63,7 +63,15 @@ export default function Blog({ post, morePosts, preview }: Props) {
             alignItems={'center'}
             marginTop={'90px'}
           >
-            <Heading maxWidth={'750px'}>
+            <Heading
+              paddingX={'10px'}
+              size={{
+                base: 'xl',
+                md: '2xl',
+              }}
+              maxWidth={'750px'}
+              lineHeight={1.8}
+            >
               {post.title}
             </Heading>
           </Flex>
@@ -81,7 +89,7 @@ type Params = {
 }
 
 export async function getStaticProps({ params }: Params) {
-  const post = getPostBySlug(params.slug, [
+  const post = getPostBySlug(params.slug, DirectoryType.BLOG, [
     'title',
     'date',
     'slug',
@@ -103,7 +111,7 @@ export async function getStaticProps({ params }: Params) {
 }
 
 export async function getStaticPaths() {
-  const posts = getAllPosts(['slug'])
+  const posts = getAllPosts(DirectoryType.BLOG, ['slug'])
 
   return {
     paths: posts.map((post) => {

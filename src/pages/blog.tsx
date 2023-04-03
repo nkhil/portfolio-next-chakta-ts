@@ -1,10 +1,12 @@
 import Head from 'next/head'
 import type { BlogPost } from "@/data/blog";
-import { featuredBlogPosts } from '@/data/blog';
+import { blogPosts } from '@/data/blog';
 import MainContainer from '@/components/MainContainer'
 import Navbar from '@/components/Navbar';
+import Footer from '@/components/Footer';
 import { NavItem } from '@/components/Navbar';
-import { Container, Stack, Center, Button, SimpleGrid, Heading, Text } from '@chakra-ui/react'
+import NextLink from 'next/link'
+import { Container, Stack, Flex, Link, Center, Button, SimpleGrid, Heading, Text } from '@chakra-ui/react'
 
 export default function Blog({ blogPosts }: { blogPosts: Array<BlogPost> }) {
   return (
@@ -53,14 +55,34 @@ export default function Blog({ blogPosts }: { blogPosts: Array<BlogPost> }) {
             { "A list of blog posts I've written" }
           </Text>
 
-          <Stack>
-            { blogPosts.map(p => (
-              <Text key={p.id}>
-                { p.title }
-              </Text>
-            ))}
-          </Stack>
+          <Flex flexDirection={'row'}>
+            <Flex
+              flexDirection={'column'}
+              justifyContent={'center'}
+              alignItems={'center'}
+              margin={'auto'}
+              paddingX={'10px'}
+            >
+              <Stack>
+                { blogPosts.map(p => (
+                  <NextLink key={p.id} href={`/blog${p.path}`} passHref>
+                    <Text
+                      key={p.id}
+                      fontSize={{
+                        base: 'md',
+                        md: 'lg',
+                      }}
+                    >
+                      { p.title }
+                    </Text>
+                  </NextLink>
+                ))}
+              </Stack>
+            </Flex>
+          </Flex>
+
         </Container>
+        <Footer />
       </MainContainer>
     </>
   )
@@ -69,7 +91,7 @@ export default function Blog({ blogPosts }: { blogPosts: Array<BlogPost> }) {
 export async function getServerSideProps() {
   return {
     props: {
-      blogPosts: featuredBlogPosts,
+      blogPosts: blogPosts,
     },
   }
 }

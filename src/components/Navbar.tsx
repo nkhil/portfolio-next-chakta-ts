@@ -53,7 +53,6 @@ export default function Navbar({ activeItem }: { activeItem?: NavItem }) {
                 fontFamily={'logo'}
                 fontWeight={'medium'}
                 fontSize={'3xl'}
-                paddingLeft={'10'}
                 marginRight={'auto'}
                 display={{
                   base: 'none',
