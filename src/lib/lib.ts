@@ -2,15 +2,29 @@ import fs from 'fs'
 import { join } from 'path'
 import matter from 'gray-matter'
 
-const postsDirectory = join(process.cwd(), '_posts')
-
-export function getPostSlugs() {
-  return fs.readdirSync(postsDirectory)
+export enum DirectoryType {
+  POSTS,
+  BLOG,
 }
 
-export function getPostBySlug(slug: string, fields: string[] = []) {
+function getPostsDirectory(type: DirectoryType) {
+  switch (type) {
+    case DirectoryType.POSTS:
+      return join(process.cwd(), '_posts')
+    case DirectoryType.BLOG:
+      return join(process.cwd(), '_blog')
+    default:
+      throw new Error(`Unexpected directory type found. Expected ${DirectoryType.POSTS} or ${DirectoryType.BLOG}`)
+  }
+}
+
+export function getPostSlugs(directoryType: DirectoryType) {
+  return fs.readdirSync(getPostsDirectory(directoryType))
+}
+
+export function getPostBySlug(slug: string, directoryType: DirectoryType, fields: string[] = []) {
   const realSlug = slug.replace(/\.md$/, '')
-  const fullPath = join(postsDirectory, `${realSlug}.md`)
+  const fullPath = join(getPostsDirectory(directoryType), `${realSlug}.md`)
   const fileContents = fs.readFileSync(fullPath, 'utf8')
   const { data, content } = matter(fileContents)
 
@@ -24,6 +38,7 @@ export function getPostBySlug(slug: string, fields: string[] = []) {
     if (field === 'slug') {
       items[field] = realSlug
     }
+
     if (field === 'content') {
       items[field] = content
     }
@@ -36,10 +51,10 @@ export function getPostBySlug(slug: string, fields: string[] = []) {
   return items
 }
 
-export function getAllPosts(fields: string[] = []) {
-  const slugs = getPostSlugs()
+export function getAllPosts(directoryType: DirectoryType, fields: string[] = []) {
+  const slugs = getPostSlugs(directoryType)
   const posts = slugs
-    .map((slug) => getPostBySlug(slug, fields))
+    .map((slug) => getPostBySlug(slug, directoryType, fields))
     .sort((post1, post2) => (post1.date > post2.date ? -1 : 1))
   return posts
 }
