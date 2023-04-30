@@ -24,7 +24,7 @@ const styles = {
     body: {
       bg: '#000',
       color: '#fff',
-    }
+    },
   })
 }
 
@@ -33,4 +33,9 @@ export const theme = extendTheme({
   fonts,
   styles,
   config,
+  textStyles: {
+    h2: {
+      lineHeight: '1.5',
+    },
+  },
 })

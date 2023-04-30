@@ -67,10 +67,12 @@ export default function Blog({ post, morePosts, preview }: Props) {
               paddingX={'10px'}
               size={{
                 base: 'xl',
-                md: '2xl',
+                md: 'xl',
               }}
               maxWidth={'750px'}
-              lineHeight={1.8}
+              lineHeight={1.5}
+              marginBottom={6}
+              textStyle='h2'
             >
               {post.title}
             </Heading>

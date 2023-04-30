@@ -32,8 +32,8 @@ export default function BlogContent({ markdown }: { markdown: string }) {
         remarkPlugins={[remarkGfm]}
         rehypePlugins={[rehypeRaw]}
         components={{
-          h1: Heading,
-          h2: (props) => <Heading my={6} size="lg" {...props} />,
+          h1: (props) => <Heading marginBottom={10} {...props} />,
+          h2: (props) => <Heading marginBottom={6} marginTop={'70px'} size="lg" {...props} />,
           h3: (props) => <Heading my={4} size="md" {...props} />,
           p: (props) => <Text my={4} lineHeight={'180%'} fontSize={'lg'} color={'textColor'} {...props} />,
           ul: (props) => <UnorderedList my={4} {...props} />,
