@@ -9,41 +9,42 @@ export type Project = {
 
 export const featuredProjects: Array<Project> = [
   {
-    id: '61543462-AC3D-46DE-8B38-A4BEBBDAD123',
+    id: '61543462-ac3d-46de-8b38-a4bebbdad123',
     title: 'Leaderboard API',
     description: 'A REST api to manage leaderboards',
-    articleUrl: 'https://google.com',
-    sourceUrl: 'http://google.com',
-    demoUrl: 'https://google.com',
+    articleUrl: '/leaderboard-api',
+    sourceUrl: 'https://github.com/nkhil/leaderboard-api',
   },
   {
-    id: 'EA9F08D5-A40F-411C-AC79-9D007AC862D5',
+    id: 'ea9f08d5-a40f-411c-ac79-9d007ac862d5',
     title: 'Performance test helper',
     description: 'Library based on perf_hooks',
-    sourceUrl: 'http://google.com'
+    articleUrl: '/performance-test-helper',
+    sourceUrl: 'https://github.com/nkhil/perf-test-helper',
   },
   {
-    id: 'AFBFC969-80D7-4F66-A2D2-4A90546596F4',
+    id: 'afbfc969-80d7-4f66-a2d2-4a90546596f4',
     title: 'Remember numbers',
     description: 'Convert numbers into memorable strings',
-    articleUrl: 'https://google.com',
-    demoUrl: 'https://google.com',
+    articleUrl: '/remember-numbers',
+    sourceUrl: 'https://github.com/nkhil/remember-numbers',
   },
   {
-    id: '03904343-2587-40AB-B84E-5BBDBF8D8503',
+    id: '03904343-2587-40ab-b84e-5bbdbf8d8503',
     title: 'Spending tracker',
     description: 'Web app to help track spending',
-    sourceUrl: 'http://google.com'
+    sourceUrl: 'https://github.com/nkhil/spending-tracker',
+    articleUrl: '/spending-tracker',
   },
   {
-    id: '10D07C00-4065-4C5E-B8F0-D9DB836341F4',
+    id: '10d07c00-4065-4c5e-b8f0-d9db836341f4',
     title: 'Weather CLI',
     description: 'Get the weather in your CLI',
     articleUrl: 'https://google.com',
     sourceUrl: 'http://google.com'
   },
   {
-    id: 'DFCD370C-1696-4706-B10E-6352DD8BC30E',
+    id: 'dfcd370c-1696-4706-b10e-6352dd8bc30e',
     title: 'Another one',
     description: 'This is just a placeholder',
   },
