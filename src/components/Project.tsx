@@ -6,6 +6,7 @@ import {
   Stack,
   Button,
 } from '@chakra-ui/react'
+import NextLink from 'next/link'
 
 import type { Project } from '../data/projects'
 
@@ -54,40 +55,48 @@ export default function Project(
           left={'15px'}
         >
           {
-            project.articleUrl && <Button
-              colorScheme='gray'
-              variant='outline'
-              size='xs'
-              width={'18'}
-              _hover={{ bg: '#6FCF97', color: '#000', border: '1px solid #6FCF97' }}
-            >
-              Article
-            </Button>
-          
+            project.articleUrl && <>
+              <NextLink href={project.articleUrl} passHref>
+                <Button
+                  colorScheme='gray'
+                  variant='outline'
+                  size='xs'
+                  width={'18'}
+                  _hover={{ bg: '#6FCF97', color: '#000', border: '1px solid #6FCF97' }}
+                >
+                  Article
+                </Button>
+              </NextLink>
+            </>
           }
           {
-            project.sourceUrl && <Button
-              colorScheme='gray'
-              variant='outline'
-              size='xs'
-              width={'17'}
-              _hover={{ bg: '#6FCF97', color: '#000', border: '1px solid #6FCF97' }}
-            >
-              Source
-            </Button>
+            project.sourceUrl && <><NextLink href={project.sourceUrl} target='_blank' passHref>
+                <Button
+                  colorScheme='gray'
+                  variant='outline'
+                  size='xs'
+                  width={'17'}
+                  _hover={{ bg: '#6FCF97', color: '#000', border: '1px solid #6FCF97' }}
+                >
+                  Source
+                </Button>
+              </NextLink>
+            </>
           }
           {
-            project.demoUrl && <Button
-              colorScheme='gray'
-              variant='outline'
-              size='xs'
-              width={'17'}
-              _hover={{ bg: '#6FCF97', color: '#000', border: '1px solid #6FCF97' }}
-            >
-              Demo
-            </Button>
+            project.demoUrl && <><NextLink href={project.demoUrl} passHref target='_blank'>
+              <Button
+                colorScheme='gray'
+                variant='outline'
+                size='xs'
+                width={'17'}
+                _hover={{ bg: '#6FCF97', color: '#000', border: '1px solid #6FCF97' }}
+              >
+                Demo
+              </Button>
+            </NextLink>
+            </>
           }
-          
         </Flex>
 
       </Stack>
