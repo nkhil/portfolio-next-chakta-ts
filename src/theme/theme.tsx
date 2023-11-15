@@ -1,6 +1,7 @@
 import { extendTheme, type ThemeConfig } from '@chakra-ui/react'
 
 import "@fontsource/press-start-2p"
+import "@fontsource/ibm-plex-mono"
 
 const colors = {
   primaryFontColor: '#fff',
@@ -9,8 +10,8 @@ const colors = {
 }
 
 const fonts = {
-  heading: `'Space Mono', sans-serif`,
-  body: `'Space Mono', sans-serif`,
+  heading: `'IBM Plex Mono', sans-serif`,
+  body: `'IBM Plex Mono', sans-serif`,
   logo: `'Press Start 2P', sans-serif`,
 }
 
