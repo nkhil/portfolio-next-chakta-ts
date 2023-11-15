@@ -11,7 +11,7 @@ tags:
   - 'hoisting'
 ---
 
-![status code checker](/images/stts.png)
+![status code checker](./stts.png)
 
 I built a tool that lets me look up definitions for HTTP status codes offline and straight from within the command line.
 
@@ -103,3 +103,6 @@ This is the shape of the result object:
   ```
 
 And that's it, once I have my data, I don't need to scrap again (thankfully HTTP status codes don't change every other week) and I can use it as a quick reference resource.
+
+P.S. If you have any questions, feel free to tweet me [@nkhil](https://twitter.com/nkhil).
+
