@@ -6,21 +6,21 @@ posttype: "blog"
 category: "javascript"
 description: ""
 ---
-![test img](./k8.png)
+![test img](/images/blog/kubernetes-context/k8.png)
 
-Quick post to list kubectl commands to view and change contexts, as I had to search around quite a bit. 
+Quick post to list kubectl commands to view and change contexts, as I had to search around quite a bit.
 
 ## Get current contexts
 
 ```bash
-kubectl config current-context 
+kubectl config current-context
 ```
 
 ## To list all available contexts
 
 ```bash
 kubectl config get-contexts
-# display list of contexts 
+# display list of contexts
 ```
 
 ## Set a context
