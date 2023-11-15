@@ -3,18 +3,18 @@ import { join } from 'path'
 import matter from 'gray-matter'
 
 export enum DirectoryType {
-  POSTS,
+  PROJECT,
   BLOG,
 }
 
 function getPostsDirectory(type: DirectoryType) {
   switch (type) {
-    case DirectoryType.POSTS:
-      return join(process.cwd(), '_posts')
+    case DirectoryType.PROJECT:
+      return join(process.cwd(), '_projects')
     case DirectoryType.BLOG:
       return join(process.cwd(), '_blog')
     default:
-      throw new Error(`Unexpected directory type found. Expected ${DirectoryType.POSTS} or ${DirectoryType.BLOG}`)
+      throw new Error(`Unexpected directory type found. Expected ${DirectoryType.PROJECT} or ${DirectoryType.BLOG}`)
   }
 }
 
