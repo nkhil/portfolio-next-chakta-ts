@@ -1,4 +1,4 @@
-import { Container, Center, Flex, Link, Button, SimpleGrid, Heading, Text, Stack } from '@chakra-ui/react'
+import { Container, Flex, Link, Text } from '@chakra-ui/react'
 
 export default function Footer() {
   return (
@@ -20,7 +20,7 @@ export default function Footer() {
           paddingTop={'20px'}
           borderTop={'1px solid #fff'}
         >
-          <Text lineHeight={'1.8'} textAlign={'center'}>The source code for this website can be found here under an MIT license</Text>
+          <Text lineHeight={'1.8'} textAlign={'center'}>The source code for this website can be found <Link href='https://github.com/nkhil/portfolio-next-chakta-ts' target={'_blank'} borderBottom={'1px solid #fff'} _hover={{ textDecoration: 'none', color: '#6FCF97' }}>here</Link> under an MIT license</Text>
         </Flex>
       </Container>
     </>
