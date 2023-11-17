@@ -6,7 +6,7 @@ posttype: "blog"
 category: "javascript"
 description: ""
 ---
-![test img](./stdout.png)
+![test img](/images/blog/testing-stdout/stdout.png)
 
 I’m writing this for all of you who’ve been searching for terms like:
 - How to test stdout in Node

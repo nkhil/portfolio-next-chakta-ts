@@ -191,4 +191,3 @@ function orchestrator(requestBody) {
   await createAddress(requestBody);
 }
 ```
-I hope that has been useful. If you have any questions, you can reach me [@nkhil](https://twitter.com/nkhil). [Click here](https://tinyletter.com/nkhil) to get any new posts I write in your inbox.
