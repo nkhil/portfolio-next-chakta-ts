@@ -2,12 +2,12 @@ import {
   Container,
   Heading,
   Text,
-  Link,
   List,
   ListItem,
   Center,
   Button,
 } from '@chakra-ui/react'
+import NextLink from 'next/link'
 import type { BlogPost } from '../data/blog'
 import { useRouter } from 'next/router'
 
@@ -40,7 +40,7 @@ export default function ArticlesSection({ blogPosts }: { blogPosts: Array<BlogPo
         { "Here are some things I've written" }
       </Text>
 
-      <List 
+      <List
         spacing={3}
         padding={'20px'}
       >
@@ -54,13 +54,13 @@ export default function ArticlesSection({ blogPosts }: { blogPosts: Array<BlogPo
             borderBottom={'1px solid #fff'}
             listStyleType='none'
             key={p.id}
+            _hover={{ textDecoration: 'none', color: '#6FCF97' }}
           >
-            <Link
-              href={p.path} 
-              _hover={{ textDecoration: 'none', color: '#6FCF97' }}
+            <NextLink
+              href={p.path}
             >
               {p.title}
-            </Link>
+            </NextLink>
           </ListItem>
         ))}
       </List>

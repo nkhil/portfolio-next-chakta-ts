@@ -48,31 +48,39 @@ Here’s how we will create our public-private key pair, export it and write it 
 const crypto = require('crypto')
 const fs = require('fs')
 
-const { publicKey, privateKey } = crypto.generateKeyPairSync("rsa", {
+const {
+  publicKey,
+  privateKey
+} = crypto.generateKeyPairSync("rsa", {
   // The standard secure default length for RSA keys is 2048 bits
   modulusLength: 2048,
 })
 
-// *********************************************************************
-//
 // To export the public key and write it to file:
 
-const exportedPublicKeyBuffer = publicKey.export({ type: 'pkcs1', format: 'pem' })
-fs.writeFileSync('public.pem', exportedPublicKeyBuffer, { encoding: 'utf-8' })
-// *********************************************************************
+const exportedPublicKeyBuffer = publicKey.export({
+  type: 'pkcs1',
+  format: 'pem'
+})
 
+fs.writeFileSync('public.pem', exportedPublicKeyBuffer, {
+  encoding: 'utf-8' 
+})
 
 // *********************************************************************
 //
 // To export the private key and write it to file
 
-const exportedPrivateKeyBuffer = privateKey.export({ type: 'pkcs1', format: 'pem' })
-fs.writeFileSync('private.pem', exportedPrivateKeyBuffer, { encoding: 'utf-8' })
+const exportedPrivateKeyBuffer = privateKey.export({
+  type: 'pkcs1',
+  format: 'pem' 
+})
 
-// *********************************************************************
-```
+fs.writeFileSync('private.pem', exportedPrivateKeyBuffer, {
+  encoding: 'utf-8'
+})
 
-To create the public / private key pair, you can run:
+// To create the public / private key pair, you can run:
 
 ```console
 
@@ -91,9 +99,13 @@ Here’s how we will be encrypting the data in the file called data_to_encrypt.t
 const fs = require('fs')
 const crypto = require('crypto')
 
-const dataToEncrypt = fs.readFileSync('data_to_encrypt.txt', { encoding: 'utf-8' })
+const dataToEncrypt = fs.readFileSync('data_to_encrypt.txt', { 
+  encoding: 'utf-8'
+})
 
-const publicKey = Buffer.from(fs.readFileSync('public.pem', { encoding: 'utf-8' }))
+const publicKey = Buffer.from(fs.readFileSync('public.pem', {
+  encoding: 'utf-8'
+}))
 
 const encryptedData = crypto.publicEncrypt(
   {
@@ -105,16 +117,18 @@ const encryptedData = crypto.publicEncrypt(
   Buffer.from(dataToEncrypt)
 )
 
-fs.writeFileSync('encrypted_data.txt', encryptedData.toString('base64'), { encoding: 'utf-8' })
+fs.writeFileSync(
+  'encrypted_data.txt',
+  encryptedData.toString('base64'),
+  { encoding: 'utf-8' }
+)
 
 ```
 
 To encrypt the data in data_to_encrypt.txt (that we created in step 1 above), use
 
 ```console
-
 npm run encrypt-data
-
 ```
 
 Once you run this ^, you should have a file named `encrypted_data.txt` in your project root. Feel free to open this file, this is the garbled version of our data.
@@ -127,8 +141,12 @@ Here’s the code to decrypt the data
 const crypto = require('crypto')
 const fs = require('fs')
 
-const encryptedData = fs.readFileSync('encrypted_data.txt', { encoding: 'utf-8' })
-const privateKey = fs.readFileSync('private.pem', { encoding: 'utf-8' })
+const encryptedData = fs.readFileSync('encrypted_data.txt', {
+  encoding: 'utf-8' 
+})
+const privateKey = fs.readFileSync('private.pem', {
+  encoding: 'utf-8'
+})
 
 const decryptedData = crypto.privateDecrypt(
   {
@@ -142,7 +160,11 @@ const decryptedData = crypto.privateDecrypt(
   Buffer.from(encryptedData, 'base64'),
 )
 
-fs.writeFileSync('decrypted_data.txt', decryptedData.toString('utf-8'), { encoding: 'utf-8' })
+fs.writeFileSync(
+  'decrypted_data.txt',
+  decryptedData.toString('utf-8'),
+  { encoding: 'utf-8' }
+)
 ```
 
 Your decrypted data should be the same as the contents of the file `data_to_encrypt.txt`.

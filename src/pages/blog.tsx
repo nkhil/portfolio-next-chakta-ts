@@ -6,7 +6,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import { NavItem } from '@/components/Navbar';
 import NextLink from 'next/link'
-import { Container, Stack, Flex, Link, Center, Button, SimpleGrid, Heading, Text } from '@chakra-ui/react'
+import { Container, List, Flex, ListItem, Heading, Text } from '@chakra-ui/react'
 
 export default function Blog({ blogPosts }: { blogPosts: Array<BlogPost> }) {
   return (
@@ -63,21 +63,30 @@ export default function Blog({ blogPosts }: { blogPosts: Array<BlogPost> }) {
               margin={'auto'}
               paddingX={'10px'}
             >
-              <Stack>
+              <List
+                spacing={3}
+                padding={'20px'}
+              >
                 { blogPosts.map(p => (
-                  <NextLink key={p.id} href={`/blog${p.path}`} passHref>
-                    <Text
-                      key={p.id}
-                      fontSize={{
-                        base: 'md',
-                        md: 'lg',
-                      }}
-                    >
-                      { p.title }
-                    </Text>
+                  <ListItem
+                  fontSize={{
+                    base: 'm',
+                    md: 'lg',
+                  }}
+                  paddingBottom={'15px'}
+                  borderBottom={'1px solid #fff'}
+                  listStyleType='none'
+                  key={p.id}
+                  _hover={{ textDecoration: 'none', color: '#6FCF97' }}
+                >
+                  <NextLink
+                    href={p.path}
+                  >
+                    {p.title}
                   </NextLink>
+                </ListItem>
                 ))}
-              </Stack>
+              </List>
             </Flex>
           </Flex>
 
