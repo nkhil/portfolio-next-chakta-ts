@@ -15,7 +15,7 @@ tags:
 
 I built a tool that lets me look up definitions for HTTP status codes offline and straight from within the command line.
 
-I want to give full credit to [https://httpstatuses.com/](https://httpstatuses.com/) for a thoroughly useful resource made available without ads. 
+I want to give full credit to [https://httpstatuses.com/](https://httpstatuses.com/) for a thoroughly useful resource made available without ads.
 
 ## Setup
 
@@ -25,7 +25,7 @@ Install the npm module globally
 npm install -g stts
 ```
 
-You should now be able to use it by typing `stts` followed by any HTTP code you want a quick definition for. Example: 
+You should now be able to use it by typing `stts` followed by any HTTP code you want a quick definition for. Example:
 
 ```bash
 stts 301
