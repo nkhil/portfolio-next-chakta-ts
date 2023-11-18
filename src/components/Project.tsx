@@ -15,7 +15,7 @@ export default function Project(
   return (
     <Card
       width={'290px'}
-      minHeight={'200px'}
+      minHeight={'220px'}
       backgroundColor={'#19191B'}
       borderRadius={5}
       border={'1px solid #2c2c2c'}
@@ -41,6 +41,7 @@ export default function Project(
           noOfLines={2}
           fontSize={'sm'}
           color={'#999'}
+          marginBottom={'10px'}
         >
           { project.description }
         </Text>
@@ -56,7 +57,7 @@ export default function Project(
         >
           {
             project.articleUrl && <>
-              <NextLink href={project.articleUrl} passHref>
+              <NextLink href={`/projects${project.articleUrl}`} passHref>
                 <Button
                   colorScheme='gray'
                   variant='outline'

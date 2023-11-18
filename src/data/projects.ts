@@ -9,6 +9,54 @@ export type Project = {
 
 export const featuredProjects: Array<Project> = [
   {
+    id: 'b73c6273-15be-4380-90bc-81a4ca38b832',
+    title: 'E-ink weather display',
+    description: 'Weather display using raspberry pi and an e-ink display',
+    articleUrl: '/raspberry-pi-zero-weather-display',
+    sourceUrl: 'https://gist.github.com/nkhil/0870b47ee2823a43aa5d6aee3ff17aad'
+  },
+  {
+    id: '35cd1881-9a9d-487e-b8f3-3d3f76aa4618',
+    title: 'HTTP status code lookup',
+    description: 'Lookup what an HTTP status code means',
+    articleUrl: '/http-status-code-checker',
+    sourceUrl: 'https://github.com/nkhil/stts',
+    demoUrl: 'https://www.npmjs.com/package/stts',
+  },
+  {
+    id: '0a7fd616-e768-44c9-b9bd-40859527a5c3',
+    title: 'School website',
+    description: 'Using react\'s useReducer & useContext',
+    articleUrl: '/responsive-school-website',
+    sourceUrl: 'https://github.com/nkhil/school-test',
+    demoUrl: 'https://stmichaels-ahmednagar.org/',
+  },
+  {
+    id: 'afbfc969-80d7-4f66-a2d2-4a90546596f4',
+    title: 'Remember numbers',
+    description: 'Convert numbers into memorable strings',
+    articleUrl: '/remember-numbers',
+    sourceUrl: 'https://github.com/nkhil/remember-numbers',
+    demoUrl: 'https://www.npmjs.com/package/remember-numbers',
+  },
+  {
+    id: '61543462-ac3d-46de-8b38-a4bebbdad123',
+    title: 'Leaderboard API',
+    description: 'A REST api to manage leaderboards',
+    articleUrl: '/leaderboard-api',
+    sourceUrl: 'https://github.com/nkhil/leaderboard-api',
+  },
+  {
+    id: 'ea9f08d5-a40f-411c-ac79-9d007ac862d5',
+    title: 'Performance test helper',
+    description: 'Library based on perf_hooks',
+    articleUrl: '/performance-test-helper',
+    sourceUrl: 'https://github.com/nkhil/perf-test-helper',
+  },
+]
+
+export const projects: Array<Project> = [
+  {
     id: '61543462-ac3d-46de-8b38-a4bebbdad123',
     title: 'Leaderboard API',
     description: 'A REST api to manage leaderboards',
@@ -28,6 +76,7 @@ export const featuredProjects: Array<Project> = [
     description: 'Convert numbers into memorable strings',
     articleUrl: '/remember-numbers',
     sourceUrl: 'https://github.com/nkhil/remember-numbers',
+    demoUrl: 'https://www.npmjs.com/package/remember-numbers',
   },
   {
     id: '03904343-2587-40ab-b84e-5bbdbf8d8503',
@@ -40,12 +89,88 @@ export const featuredProjects: Array<Project> = [
     id: '10d07c00-4065-4c5e-b8f0-d9db836341f4',
     title: 'Weather CLI',
     description: 'Get the weather in your CLI',
-    articleUrl: 'https://google.com',
-    sourceUrl: 'http://google.com'
+    articleUrl: '/weather-command-line',
+    sourceUrl: 'https://github.com/nkhil/weather-script'
   },
   {
-    id: 'dfcd370c-1696-4706-b10e-6352dd8bc30e',
-    title: 'Another one',
-    description: 'This is just a placeholder',
+    id: '843f2669-a86b-4064-946c-dd7615c5b149',
+    title: 'Pineapple Journal',
+    description: 'Journaling web app',
+    articleUrl: '/pineapple-journaling-app',
+    sourceUrl: 'https://github.com/nkhil/pineapple02'
+  },
+  {
+    id: 'b73c6273-15be-4380-90bc-81a4ca38b832',
+    title: 'E-ink weather display',
+    description: 'Weather display using raspberry pi and an e-ink display',
+    articleUrl: '/raspberry-pi-zero-weather-display',
+    sourceUrl: 'https://gist.github.com/nkhil/0870b47ee2823a43aa5d6aee3ff17aad'
+  },
+  {
+    id: 'd5f363e3-8819-4b44-85b2-53167b946e58',
+    title: 'Bombay train map',
+    description: 'I designed a train map for Mumbai',
+    articleUrl: '/bombay-train-map-design',
+  },
+  {
+    id: '397ec02a-fda5-40e4-9d7e-1a8cd40ee41c',
+    title: 'Brexit chrome extension',
+    description: 'A chrome extension that converts the word \'Brexit\' to \'Breadsticks\'',
+    articleUrl: '/brexit-means-breadsticks-chrome-extension',
+    sourceUrl: 'https://github.com/nkhil/Brexit_means_Breadsticks',
+    demoUrl: 'https://chrome.google.com/webstore/detail/brexit-means-breadsticks/okbmmlhhebmgpjgjhffamejlcgclpkkh?hl=en-GB',
+  },
+  {
+    id: 'c9b3d372-5e61-46eb-ac6e-da09d90d5e69',
+    title: 'CNV',
+    description: 'A command line unit converter',
+    articleUrl: '/cnv-convert-units-in-command-line',
+    sourceUrl: 'https://github.com/convert-units/convert-units',
+    demoUrl: 'https://www.npmjs.com/package/cnv',
+  },
+  {
+    id: '20d941f3-7a23-4980-885c-da3e64c24936',
+    title: 'Fixture maker',
+    description: 'Create fake data in any shape',
+    articleUrl: '/fixture-maker',
+    sourceUrl: 'https://github.com/nkhil/fixture-maker',
+    demoUrl: 'https://www.npmjs.com/package/fixture-maker',
+  },
+  {
+    id: '35cd1881-9a9d-487e-b8f3-3d3f76aa4618',
+    title: 'HTTP status code lookup',
+    description: 'Lookup what an HTTP status code means',
+    articleUrl: '/http-status-code-checker',
+    sourceUrl: 'https://github.com/nkhil/stts',
+    demoUrl: 'https://www.npmjs.com/package/stts',
+  },
+  {
+    id: 'f4b5541a-f55d-4229-97d6-dc059cbfa3fe',
+    title: 'Startups in London',
+    description: 'A list of startups in London',
+    articleUrl: '/london-startups',
+    sourceUrl: 'https://github.com/nkhil/startupsinlondon-front-end',
+  },
+  {
+    id: '6e1219ec-2808-4eb0-94a3-89ca7bac362b',
+    title: 'State management (react)',
+    description: 'Using react\'s useReducer & useContext',
+    articleUrl: '/react-state-management-using-usereducer-and-usecontext',
+    sourceUrl: 'https://github.com/nkhil/local-store',
+  },
+  {
+    id: '0a7fd616-e768-44c9-b9bd-40859527a5c3',
+    title: 'School website',
+    description: 'Using react\'s useReducer & useContext',
+    articleUrl: '/responsive-school-website',
+    sourceUrl: 'https://github.com/nkhil/school-test',
+    demoUrl: 'https://stmichaels-ahmednagar.org/',
+  },
+  {
+    id: 'd3ede983-12ea-4c21-87fb-c56ffc9ce0f8',
+    title: 'Secret helper',
+    description: 'A library to help with api keys, salts, hashes etc',
+    articleUrl: '/secret-helper-library',
+    sourceUrl: 'https://github.com/subgeniuscorp/secret-helperhttps://www.npmjs.com/package/@subgeniuscorp/secret-helper',
   },
 ]

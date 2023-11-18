@@ -2,7 +2,7 @@ import Head from 'next/head'
 import Navbar from '@/components/Navbar'
 import { Container, Center, Button, SimpleGrid, Heading, Text } from '@chakra-ui/react'
 import Project from '@/components/Project'
-import { featuredProjects, type Project as ProjectType } from '../data/projects'
+import { projects, type Project as ProjectType } from '../data/projects'
 import MainContainer from '@/components/MainContainer'
 import { NavItem } from '@/components/Navbar'
 import Footer from '@/components/Footer'
@@ -67,9 +67,6 @@ export default function Projects({ projects }: { projects: Array<ProjectType> })
               {projects.map(project => (
                 <Project project={project} key={project.id} />
               ))}
-              {projects.map(project => (
-                <Project project={project} key={project.id} />
-              ))}
 
             </SimpleGrid>
 
@@ -83,7 +80,7 @@ export default function Projects({ projects }: { projects: Array<ProjectType> })
 export async function getServerSideProps() {
   return {
     props: {
-      projects: featuredProjects,
+      projects,
     },
   }
 }

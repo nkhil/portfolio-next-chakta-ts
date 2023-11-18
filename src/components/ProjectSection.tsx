@@ -49,7 +49,6 @@ export default function ProjectsSection({ projects }: { projects: Array<ProjectT
         ))}
 
       </SimpleGrid>
-      
       <Center marginTop={'10'}>
         <Button
           onClick={() => router.push('/projects')}
