@@ -14,13 +14,13 @@ The snippets below assume your private key file is called private.key and you’
 
 ## The command you need is this:
 
-```
+```bash
 ssh-keygen -p -N "" -m pem -f private.key
 ```
 
 However, I ended up getting this error:
 
-```
+```bash
 Permissions 0777 for 'private.key' are too open.
  It is recommended that your private key files are NOT accessible by others.
  This private key will be ignored.
@@ -28,24 +28,24 @@ Permissions 0777 for 'private.key' are too open.
 
 I solved this👆 issue with:
 
-```
+```bash
 chmod 600 private.key
 ```
 
 Then I ran into the following error:
 
-```
+```bash
 Key has comment 'This is a comment'
 ```
 
 I needed to remove this comment, which I did using:
 
-```
+```bash
 ssh-keygen -c -C "" -f private.key
 ```
 
 After these steps, the original command worked great 🎉
 
-```
+```bash
 ssh-keygen -p -N “” -m pem -f private.key
 ```
