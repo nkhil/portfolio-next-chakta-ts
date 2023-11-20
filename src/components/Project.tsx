@@ -31,7 +31,10 @@ export default function Project(
       >
         <Heading
           fontWeight={'bold'}
-          size='md'
+          size={{
+            base: 'sm',
+            md: 'md',
+          }}
           lineHeight={'1.5'}
         >
           { project.title }
@@ -39,7 +42,10 @@ export default function Project(
 
         <Text
           noOfLines={2}
-          fontSize={'sm'}
+          fontSize={{
+            base: 'smaller',
+            md: 'md',
+          }}
           color={'#999'}
           marginBottom={'10px'}
         >
@@ -51,7 +57,6 @@ export default function Project(
           gap={3}
           marginBottom={'50px'}
           marginTop={'1rem'}
-          position={'absolute'}
           bottom={'1.5rem'}
           left={'15px'}
         >

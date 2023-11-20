@@ -32,12 +32,12 @@ export default function BlogContent({ markdown }: { markdown: string }) {
         remarkPlugins={[remarkGfm]}
         rehypePlugins={[rehypeRaw]}
         components={{
-          h1: (props) => <Heading marginBottom={10} {...props} />,
-          h2: (props) => <Heading marginBottom={6} marginTop={'70px'} size="lg" {...props} />,
-          h3: (props) => <Heading my={4} size="md" {...props} />,
-          p: (props) => <Text my={4} lineHeight={'180%'} fontSize={'lg'} color={'textColor'} {...props} />,
-          ul: (props) => <UnorderedList my={4} {...props} />,
-          ol: (props) => <OrderedList my={4} {...props} />,
+          h1: (props) => <Heading marginBottom={10} size={{ base: 'md', md: 'md' }} {...props} />,
+          h2: (props) => <Heading marginBottom={6} marginTop={'70px'} size={{ base: 'md', md: 'md' }} {...props} />,
+          h3: (props) => <Heading my={4} fontSize={{ base: 'xs', md: 'md' }} {...props} />,
+          p: (props) => <Text my={4} lineHeight={'180%'} fontSize={{ base: 'xs', md: 'md' }} color={'textColor'} {...props} />,
+          ul: (props) => <UnorderedList my={4} fontSize={{ base: 'xs', md: 'md' }} {...props} />,
+          ol: (props) => <OrderedList my={4} fontSize={{ base: 'xs', md: 'md' }} {...props} />,
           li: ListItem,
           hr: Divider,
           a: (props) => (
@@ -71,6 +71,9 @@ export default function BlogContent({ markdown }: { markdown: string }) {
                 PreTag="div"
                 {...props}
                 style={coldarkDark}
+                customStyle={{
+                  fontSize: '1em'
+                }}
               >
                 {String(children).replace(/\n$/, '')}
               </SyntaxHighlighter>

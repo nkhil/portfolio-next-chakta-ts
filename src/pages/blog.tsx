@@ -70,7 +70,7 @@ export default function Blog({ blogPosts }: { blogPosts: Array<BlogPost> }) {
                 { blogPosts.map(p => (
                   <ListItem
                   fontSize={{
-                    base: 'm',
+                    base: 'xs',
                     md: 'lg',
                   }}
                   paddingBottom={'15px'}
