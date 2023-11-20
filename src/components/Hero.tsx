@@ -15,7 +15,7 @@ export default function Hero() {
 
         <Container maxWidth={{ base: '500px', md: '600px' }}>
           <Text textAlign={'center'} fontSize={{ base: 'md', md: 'xl' }}>
-            { "I'm a software engineer who likes making things." }
+            { "I'm a human person who likes making things" }
           </Text>
         </Container>
 
