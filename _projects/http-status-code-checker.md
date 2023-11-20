@@ -11,11 +11,11 @@ tags:
   - 'hoisting'
 ---
 
-![status code checker](./stts.png)
+![status code checker](/images/projects/stts/stts.png)
 
 I built a tool that lets me look up definitions for HTTP status codes offline and straight from within the command line.
 
-I want to give full credit to [https://httpstatuses.com/](https://httpstatuses.com/) for a thoroughly useful resource made available without ads.
+I want to give full credit to [httpstatuses.com](https://httpstatuses.com/) for a thoroughly useful resource made available without ads.
 
 ## Setup
 
@@ -37,11 +37,11 @@ I love making little tools that make life easier - so I made this simple offline
 
 ## The business logic is pretty straightforward
 
-First of all, here is a link to the Github project: [https://github.com/nkhil/stts](https://github.com/nkhil/stts).
+First of all, here is a link to the Github project: [github.com/nkhil/stts](https://github.com/nkhil/stts).
 
-All my code is inside the src folder. The actual logic is super basic - I have an object (look for _data.json_ if you're looking at the github repo) with status codes and their descriptions as key-value pairs. I also have an array of all the HTTP status codes. Then it's just a matter of looping over the status codes array, and if that status code exists as a key, then I log out the description in the console. 
+All my code is inside the src folder. The actual logic is super basic - I have an object (look for _data.json_ if you're looking at the github repo) with status codes and their descriptions as key-value pairs. I also have an array of all the HTTP status codes. Then it's just a matter of looping over the status codes array, and if that status code exists as a key, then I log out the description in the console.
 
-For styling / formatting, I'm using a couple of external dependencies like chalk and word-wrap. 
+For styling / formatting, I'm using a couple of external dependencies like chalk and word-wrap.
 
 ## Getting it to work from within the command line
 
@@ -63,11 +63,11 @@ Publishing an npm package is easy and you'll find [loads](https://dev.to/thereal
 
 ## Web scraping 101
 
-I am by no means an expert at web scraping, someone at work (thanks Josh!) suggested [Cheerio](https://github.com/cheeriojs/cheerio) as the package of choice. 
+I am by no means an expert at web scraping, someone at work (thanks Josh!) suggested [Cheerio](https://github.com/cheeriojs/cheerio) as the package of choice.
 
 I start off with an array of all existing status codes, than loop over every single one of them to perform an operation.
 
-For eg: 
+For eg:
 
 ```javascript
 [200, 201, 202, 301, 302, 400].forEach(statusCode => {
@@ -76,13 +76,13 @@ For eg:
 ```
 ### Here are my logical steps:
 
-1. Concatenate each status code with 'https://httpstatuses.com/' (for eg: 'https://httpstatuses.com/200')
-2. Make a GET request to get all the HTML from that page back
-3. Find the right text using cheerio's selectors 
+- Concatenate each status code with 'https://httpstatuses.com' (for eg: 'httpstatuses.com/200')
+- Make a GET request to get all the HTML from that page back
+- Find the right text using cheerio's selectors
 
 **_Note_**: [Here's](https://github.com/nkhil/stts/blob/master/src/dataFetcher/index.js) the web scraping code.
 
-This is the shape of the result object: 
+This is the shape of the result object:
 
 ```json
 {
@@ -103,6 +103,3 @@ This is the shape of the result object:
   ```
 
 And that's it, once I have my data, I don't need to scrap again (thankfully HTTP status codes don't change every other week) and I can use it as a quick reference resource.
-
-P.S. If you have any questions, feel free to tweet me [@nkhil](https://twitter.com/nkhil).
-

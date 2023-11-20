@@ -31,7 +31,7 @@ I didn't know how to solder (at the time of writing this), so I ended up using t
 
 I wanted a case to house the thing as I don't like naked wires (especially for a thing that you may have to look at every day). I considered 3D printing, but then realised I didn't have enough time to learn the ropes of yet another thing. As cool as I think it would be, I really like making progress on projects, especially since I'm working on this mostly during the weekends.
 
-![test img](./2.jpg)
+![test img](/images/projects/raspberry-pi/2.jpg)
 
 Initially, I was going for a case that could house a battery. I went with using a cheap credit-card shaped phone charger. This is embarrassing to admit, because it would have taken me all of 30 minutes to get my head around how much power a pi zero w would need to know a credit-card shaped one would not keep the pi alive for more than a few hours.
 
