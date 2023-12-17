@@ -23,7 +23,7 @@ I also wanted to build something using Typescript and test it using [ava](https:
 
 Install `cnv` globally
 
-```
+```bash
 npm i -g cnv
 ```
 
@@ -51,7 +51,7 @@ To run tests:
 
 1. Setup the repository locally using:
 
-```
+```bash
 git clone git@github.com:nkhil/cnv.git
 cd cnv
 npm install
@@ -59,6 +59,6 @@ npm install
 
 2. Run tests:
 
-```
+```bash
 npm t
 ```
