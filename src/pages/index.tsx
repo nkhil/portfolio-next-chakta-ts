@@ -26,7 +26,7 @@ export default function Home({ projects, blogPosts }: { projects: Array<Project>
         <meta name="twitter:card" content="Hi, my name's Nikhil" />
         <meta
           property="og:description"
-          content="some description"
+          content="Nikhil Vijayan\'s personal website on the world wide web."
         />
       </Head>
 

@@ -30,6 +30,16 @@ type Props = {
   preview?: boolean
 }
 
+function shortenForDescription(content: string) {
+  const arr = content.split(' ')
+  const len = arr.length
+  if (len > 20) {
+    return arr.slice(0, 20).join(' ') + '...'
+  }
+
+  return content
+}
+
 export default function Project({ post, morePosts, preview }: Props) {
   const router = useRouter()
   const title = `${post.title}`
@@ -52,7 +62,7 @@ export default function Project({ post, morePosts, preview }: Props) {
           <meta name="twitter:card" content="Hi, my name's Nikhil" />
           <meta
             property="og:description"
-            content="some description"
+            content={shortenForDescription(post.content)}
           />
         </Head>
         <MainContainer>

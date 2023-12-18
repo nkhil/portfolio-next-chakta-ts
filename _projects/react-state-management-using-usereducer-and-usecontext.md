@@ -15,7 +15,7 @@ tags:
 
 This was my first time playing around with managing state in React without [prop drilling](https://kentcdodds.com/blog/prop-drilling/).
 
-You can see the simple, responsive app here: [https://lo-cal-store.herokuapp.com/](https://lo-cal-store.herokuapp.com/) (**Note**: the basket icon is clickable, and will take you to the basket screen).
+You can see the simple, responsive app here: [https://lo-cal-store.herokuapp.com/](https://lo-cal-store.herokuapp.com/) (**Note**: This deployment is unavailable since Heroku discontinues it's [free product plans](https://help.heroku.com/RSBRUH58/removal-of-heroku-free-product-plans-faq)).
 
 The code can be found [here](https://github.com/nkhil/local-store).
 

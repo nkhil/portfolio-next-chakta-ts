@@ -22,7 +22,7 @@ export default function Projects({ projects }: { projects: Array<ProjectType> })
         <meta name="twitter:card" content="Hi, my name's Nikhil" />
         <meta
           property="og:description"
-          content="some description"
+          content="Here are some things I've built."
         />
       </Head>
         <MainContainer>
