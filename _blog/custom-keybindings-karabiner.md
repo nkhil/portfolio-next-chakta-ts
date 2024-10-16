@@ -11,7 +11,9 @@ tags:
   - 'hoisting'
 ---
 
-I've consistently used these keybindings for fun and profit for a little longer than a year. I've cobbled these up from the internet, and maybe edited them to fit my needs.
+The [Karabiner](https://karabiner-elements.pqrs.org/) mac app allows you to install customisations to MacOs keyboards.
+
+I've consistently used these keybindings for fun and profit for a little over a year (as of October 2024). I've cobbled these up from the internet, and maybe edited them to fit my needs.
 
 ## Fn + HJKL
 
