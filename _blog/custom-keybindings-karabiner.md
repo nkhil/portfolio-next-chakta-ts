@@ -17,7 +17,15 @@ I've consistently used these keybindings for fun and profit for a little over a 
 
 ## Fn + HJKL
 
-I find myself going down to the arrow keys a whole lot, tryign to get to the last command on the terminal, trying to get to the next line in a document, or while taking notes (I use Sublime to take quick notes). This keybinding lets me access the 'down' or 'up' arrows via the `Fn + j` or `Fn + k` combinations respectively.
+I find myself having to move my hand down to the arrow keys (bottom right) a whole lot. Doing these over and over gets tiresome, and can cause strain.
+
+Some of my use-cases where I have to quickly go to the arrow keys are
+
+- Tryign to get to the last command on the terminal (by pressing ↑)
+- Writing some text in a browser, and using ↓ to select a suggestion
+- trying to get to the next line in a document, or while taking notes.
+
+This keybinding lets me access the 'down' or 'up' arrows via the `Fn + j` or `Fn + k` combinations respectively. I should say that `Fn + h` and `Fn + l` also work reliably, but I don't use them a whole lot.
 
 ```json
 {
