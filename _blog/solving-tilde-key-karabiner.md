@@ -12,9 +12,13 @@ tags:
 ---
 
 I recently upgraded MacOS to Sequoia, as well as updated my Karabiner version which resulted in my tilde key breaking.
-Typing `§` and `shift + tilde` would result in the `±` character. I'm in the UK using a UK keyboard if this is relevant.
+Typing `§` and `shift + tilde` would result in the `±` character. I'm not sure if it was the MacOS update, or the Karabiner one that broke it.
+
+I'm in the UK using a UK keyboard if this is relevant.
 
 ## Here's a fix if this ever happens to you.
+
+Essentially, in 'Simple modifications', re-map the `grave_accent_and_tilde` to `non_us_backslash` for all devices.
 
 ![karabiner-tilde-key](/images/blog/karabiner-fix/karabiner-tilde-key.png)
 
