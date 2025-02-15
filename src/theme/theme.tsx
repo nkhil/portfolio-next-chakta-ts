@@ -5,7 +5,7 @@ import "@fontsource/ibm-plex-mono"
 
 const colors = {
   primaryFontColor: '#fff',
-  black: '#000',
+  black: '#1d1f23',
   white: '#fff',
 }
 
@@ -23,7 +23,7 @@ const config: ThemeConfig = {
 const styles = {
   global: () => ({
     body: {
-      bg: '#000',
+      bg: colors.black,
       color: '#fff',
     },
   })

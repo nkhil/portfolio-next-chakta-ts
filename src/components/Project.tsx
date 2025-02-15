@@ -16,13 +16,18 @@ export default function Project(
     <Card
       width={'290px'}
       minHeight={'220px'}
-      backgroundColor={'#19191B'}
-      borderRadius={5}
-      border={'1px solid #2c2c2c'}
-      _hover={{ border: '1px solid #6FCF97' }}
+      backgroundColor={'#3b3b3b'} // 1E1E1E 19191B
+      borderRadius={1}
+      border={'1px solidrgb(48, 46, 46)'}
+      _hover={
+        {
+          border: '1px solid #6FCF97',
+        }
+      }
       color={'#fff'}
       paddingY={'15px'}
       position={'relative'}
+      filter="drop-shadow(11px 11px 0px #000000)"
     >
       <Stack
         marginY='6'

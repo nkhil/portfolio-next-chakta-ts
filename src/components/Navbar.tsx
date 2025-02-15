@@ -1,5 +1,6 @@
-import { Flex, Text, Link, Container } from '@chakra-ui/react'
+import { Flex, Text, Container } from '@chakra-ui/react'
 import NextLink from 'next/link'
+import { theme } from '../theme/theme'
 
 export enum NavItem {
   Home,
@@ -25,7 +26,7 @@ export default function Navbar({ activeItem }: { activeItem?: NavItem }) {
         right={0}
         left={0}
         zIndex={999}
-        backgroundColor={'#000'}
+        backgroundColor={theme.styles.global().body.bg}
         paddingY={'10px'}
         borderBottom={{
           base: '1px solid #2c2c2c',
@@ -40,7 +41,7 @@ export default function Navbar({ activeItem }: { activeItem?: NavItem }) {
             md: 'flex-end',
           }}
         >
-          <Container 
+          <Container
             marginRight={'auto'}
             _hover={{ textDecoration: 'none' }}
             display={{
@@ -68,7 +69,7 @@ export default function Navbar({ activeItem }: { activeItem?: NavItem }) {
             gap={8}
             paddingRight={{
               base: '0px',
-              md: '20px',
+              md: '50px',
             }}
           >
             <NextLink href='/' passHref>
@@ -80,7 +81,6 @@ export default function Navbar({ activeItem }: { activeItem?: NavItem }) {
               >
                 Home
               </Text>
-              
             </NextLink>
             <NextLink href='/projects' passHref>
               <Text
