@@ -5,8 +5,10 @@ export default function MainContainer(props: { children: ReactNode }) {
   return (
     <>
       <Container
-        maxWidth={'950px'}
+        maxWidth={'1000px'}
         padding={0}
+        border={'1px solid #fff'}
+        marginTop={'20px'}
       >
 
         { props.children }
