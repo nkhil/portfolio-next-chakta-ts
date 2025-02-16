@@ -19,7 +19,7 @@ import {
 import ReactMarkdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
 import rehypeRaw from 'rehype-raw'
-import {Prism as SyntaxHighlighter} from 'react-syntax-highlighter'
+import { Prism as SyntaxHighlighter} from 'react-syntax-highlighter'
 import { coldarkDark } from 'react-syntax-highlighter/dist/cjs/styles/prism'
 import { CodeProps } from "react-markdown/lib/ast-to-react"
 
@@ -32,12 +32,12 @@ export default function BlogContent({ markdown }: { markdown: string }) {
         remarkPlugins={[remarkGfm]}
         rehypePlugins={[rehypeRaw]}
         components={{
-          h1: (props) => <Heading marginBottom={10} size={{ base: 'md', md: 'md' }} {...props} />,
-          h2: (props) => <Heading marginBottom={6} marginTop={'70px'} size={{ base: 'md', md: 'md' }} {...props} />,
+          h1: (props) => <Heading marginBottom={10} size={{ base: 'lg', md: 'md' }} {...props} />,
+          h2: (props) => <Heading marginBottom={6} marginTop={'70px'} size={{ base: 'lg', md: 'md' }} {...props} />,
           h3: (props) => <Heading my={4} fontSize={{ base: 'xs', md: 'md' }} {...props} />,
-          p: (props) => <Text my={4} lineHeight={'180%'} fontSize={{ base: 'xs', md: 'md' }} color={'textColor'} {...props} />,
-          ul: (props) => <UnorderedList my={4} fontSize={{ base: 'xs', md: 'md' }} {...props} />,
-          ol: (props) => <OrderedList my={4} fontSize={{ base: 'xs', md: 'md' }} {...props} />,
+          p: (props) => <Text my={4} lineHeight={'180%'} fontSize={{ base: 'lg', md: 'md' }} color={'textColor'} {...props} />,
+          ul: (props) => <UnorderedList my={4} fontSize={{ base: 'lg', md: 'md' }} {...props} />,
+          ol: (props) => <OrderedList my={4} fontSize={{ base: 'lg', md: 'md' }} {...props} />,
           li: ListItem,
           hr: Divider,
           a: (props) => (

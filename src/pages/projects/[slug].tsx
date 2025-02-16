@@ -67,7 +67,7 @@ export default function Project({ post, morePosts, preview }: Props) {
             <Heading
               paddingX={'10px'}
               size={{
-                base: 'xl',
+                base: 'lg',
                 md: 'xl',
               }}
               maxWidth={'750px'}
