@@ -7,8 +7,8 @@ export default function MainContainer(props: { children: ReactNode }) {
       <Container
         maxWidth={'1000px'}
         padding={0}
-        border={'1px solid #fff'}
-        marginTop={'20px'}
+        border={{ base: 'none', md: '1px solid #fff' }}
+        marginTop={{ base: '0', md: '20px' }}
       >
 
         { props.children }
