@@ -7,6 +7,7 @@ import {
   Button,
 } from '@chakra-ui/react'
 import NextLink from 'next/link'
+import { theme } from '@/theme/theme'
 
 import type { Project } from '../data/projects'
 
@@ -16,9 +17,9 @@ export default function Project(
     <Card
       width={'290px'}
       minHeight={'220px'}
-      backgroundColor={'#3b3b3b'} // 1E1E1E 19191B
+      backgroundColor={theme.colors.black}
       borderRadius={1}
-      border={'1px solidrgb(48, 46, 46)'}
+      border={'1px solid #fff'}
       _hover={
         {
           border: '1px solid #6FCF97',
