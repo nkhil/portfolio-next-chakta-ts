@@ -73,6 +73,7 @@ export default function Project(
                   colorScheme='gray'
                   variant='outline'
                   size='xs'
+                  borderRadius={0}
                   width={'18'}
                   _hover={{ bg: '#6FCF97', color: '#000', border: '1px solid #6FCF97' }}
                 >
@@ -87,6 +88,7 @@ export default function Project(
                   colorScheme='gray'
                   variant='outline'
                   size='xs'
+                  borderRadius={0}
                   width={'17'}
                   _hover={{ bg: '#6FCF97', color: '#000', border: '1px solid #6FCF97' }}
                 >
@@ -101,6 +103,7 @@ export default function Project(
                 colorScheme='gray'
                 variant='outline'
                 size='xs'
+                borderRadius={0}
                 width={'17'}
                 _hover={{ bg: '#6FCF97', color: '#000', border: '1px solid #6FCF97' }}
               >

@@ -55,6 +55,7 @@ export default function ProjectsSection({ projects }: { projects: Array<ProjectT
           colorScheme='green'
           variant='outline'
           size='lg'
+          borderRadius={0}
           _hover={{ bg: '#6FCF97', color: '#000', border: '1px solid #6FCF97' }}
         >
           See all projects

@@ -45,6 +45,7 @@ export default function Links() {
               colorScheme='green'
               variant='outline'
               size='lg'
+              borderRadius={0}
               _hover={{ bg: '#6FCF97', color: '#000', border: '1px solid #6FCF97' }}
             >
               Github
@@ -55,6 +56,7 @@ export default function Links() {
               colorScheme='green'
               variant='outline'
               size='lg'
+              borderRadius={0}
               _hover={{ bg: '#6FCF97', color: '#000', border: '1px solid #6FCF97' }}
             >
               LinkedIN
@@ -65,6 +67,7 @@ export default function Links() {
               colorScheme='green'
               variant='outline'
               size='lg'
+              borderRadius={0}
               _hover={{ bg: '#6FCF97', color: '#000', border: '1px solid #6FCF97' }}
             >
               Medium
