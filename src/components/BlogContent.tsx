@@ -33,7 +33,7 @@ export default function BlogContent({ markdown }: { markdown: string }) {
         rehypePlugins={[rehypeRaw]}
         components={{
           h1: (props) => <Heading marginBottom={10} size={{ base: 'lg', md: 'md' }} {...props} />,
-          h2: (props) => <Heading marginBottom={6} marginTop={'70px'} size={{ base: 'lg', md: 'md' }} {...props} />,
+          h2: (props) => <Heading marginBottom={6} marginTop={'40px'} size={{ base: 'lg', md: 'md' }} {...props} />,
           h3: (props) => <Heading my={4} fontSize={{ base: 'xs', md: 'md' }} {...props} />,
           p: (props) => <Text my={4} lineHeight={'180%'} fontSize={{ base: 'lg', md: 'md' }} color={'textColor'} {...props} />,
           ul: (props) => <UnorderedList my={4} fontSize={{ base: 'lg', md: 'md' }} {...props} />,
@@ -70,9 +70,16 @@ export default function BlogContent({ markdown }: { markdown: string }) {
                 language={match[1]}
                 PreTag="div"
                 {...props}
-                style={coldarkDark}
-                customStyle={{
-                  fontSize: '1em'
+                style={{
+                  ...coldarkDark,
+                  'code[class*="language-"]': {
+                    ...coldarkDark['code[class*="language-"]'],
+                    fontFamily: '"JetBrains Mono", monospace',
+                  },
+                  'pre[class*="language-"]': {
+                    ...coldarkDark['pre[class*="language-"]'],
+                    fontFamily: '"JetBrains Mono", monospace',
+                  }
                 }}
               >
                 {String(children).replace(/\n$/, '')}
