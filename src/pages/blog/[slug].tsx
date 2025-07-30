@@ -7,7 +7,7 @@ import {
   Heading,
 } from '@chakra-ui/react'
 import BlogContent from '@/components/BlogContent'
-import Navbar, { NavItem } from '@/components/Navbar'
+import Navbar from '@/components/Navbar'
 import MainContainer from '@/components/MainContainer'
 import Footer from '@/components/Footer'
 import { DirectoryType } from '@/lib/lib'
