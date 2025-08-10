@@ -6,6 +6,11 @@ export type BlogPost = {
 
 export const featuredBlogPosts: Array<BlogPost> = [
   {
+    title: 'A practical guide to envelope encryption',
+    path: '/blog/envelope-encryption',
+    id: '0201974F-0239-460A-BF69-829D278A9586',
+  },
+  {
     title: 'RSA encryption in nodejs with code samples',
     path: '/blog/rsa-encryption-in-nodejs',
     id: 'B7DB105D-4E3E-44CD-8674-966ED70BD874',
