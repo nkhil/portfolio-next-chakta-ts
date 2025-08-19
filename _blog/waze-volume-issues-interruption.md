@@ -18,3 +18,5 @@ I've tried scouring the internet, and found [some](https://old.reddit.com/r/waze
 Essentially, I find that Waze voice instructions (for eg: "At the next roundabout, take the second exit") gets truncated / shortened mid-way and the volume gets turned down to 0. So all I hear is "At the next roundabout...".
 
 I'm using the current latest version of Waze (v5.9.5.4).
+
+One of the commentors suggests downgrading to v5.2.5.0 (via AP mirror) but this didn't work for me on a Pixel 6 running Android 16.
