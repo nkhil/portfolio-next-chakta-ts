@@ -20,3 +20,7 @@ Essentially, I find that Waze voice instructions (for eg: "At the next roundabou
 I'm using the current latest version of Waze (v5.9.5.4).
 
 One of the commentors suggests downgrading to v5.2.5.0 (via AP mirror) but this didn't work for me on a Pixel 6 running Android 16.
+
+I'm writing this in case you are also running into this issue, and may have found a solution - or are looking for one.
+
+If you do find a fix, please [drop me a line](https://bsky.app/profile/nkhil.bsky.social) somehow, somewhere.
