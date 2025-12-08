@@ -17,13 +17,13 @@ export default function Blog({ blogPosts }: { blogPosts: Array<BlogPost> }) {
         <meta name="viewport" content="width=device-width, initial-scale=1" />
         <link rel="icon" href="/favicon.ico" />
 
-        <meta property="og:url" content="https://nikhilvijayan.com" />
+        <meta property="og:url" content="https://nkhil.com/blog" />
         <meta property="og:type" content='website' />
         <meta property="og:title" content={'Nikhil Vijayan'} />
-        <meta property="og:image" content="https://nikhilvijayan.com/images/og_image.png" />
+        <meta property="og:image" content="https://nkhil.com/images/og_image.png" />
         <meta property="og:image:alt" content="Nikhil Vijayan" />
         <meta name="twitter:card" content="summary_large_image" />
-        <meta name="twitter:image" content="https://nikhilvijayan.com/images/og_image.png" />
+        <meta name="twitter:image" content="https://nkhil.com/images/og_image.png" />
         <meta
           property="og:description"
           content="I write about things I've learned while building things"
