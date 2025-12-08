@@ -50,7 +50,10 @@ export default function Project({ post, morePosts, preview }: Props) {
           <meta property="og:url" content="https://nikhilvijayan.com" />
           <meta property="og:type" content='website' />
           <meta property="og:title" content={'Nikhil Vijayan'} />
-          <meta name="twitter:card" content="Hi, my name's Nikhil" />
+          <meta property="og:image" content="https://nikhilvijayan.com/images/og_image.png" />
+          <meta property="og:image:alt" content="Nikhil Vijayan" />
+          <meta name="twitter:card" content="summary_large_image" />
+          <meta name="twitter:image" content="https://nikhilvijayan.com/images/og_image.png" />
           <meta
             property="og:description"
             content={generateDescriptionText(post.content)}
