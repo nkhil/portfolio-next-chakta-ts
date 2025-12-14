@@ -25,4 +25,6 @@ https://api.truelayer.com/connections/extend
 
 This is also documented incorrectly in [their swagger docs](https://docs.truelayer.com/openapi/683d6169ad5afd59ddfce040).
 
-I hope this helps you.
+Also, from my initial testing, the `user` object is NOT required. I was able to call this endpoint without `user` without any validation errors.
+
+I hope this helps someone.
