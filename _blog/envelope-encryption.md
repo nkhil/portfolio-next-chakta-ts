@@ -11,15 +11,24 @@ tags:
   - 'hoisting'
 ---
 
-Envelope encryption is a way to encrypt data in a secure, yet performant.
+Envelope encryption is a way to encrypt data in a secure, yet performant way.
 
-Before diving into the details, I'm going to use a use case that will help us understand why this method of envelope encryption exists, how its better than other methods etc.
+Before diving into the details, lets use a realistic use case to improve context.
 
 ## Example use case for envelope encryption
 
-You're working on a secure journalling app. One of the requirements is that all the data is encrypted at rest. Users would like to see all their previous journal entries on a single page. Remember, these entries need to be encrypted when they're stored in our persistence layer.
+You're working on a secure journalling app.
+
+The requirements are:
+
+- All user data is encrypted at rest
+- Users should be able to see all their journal entries
+
+Remember, these entries need to be encrypted when they're stored in our persistence layer.
 
 ## A quick aside on symmetric Vs asymmetric data encryption
+
+If you aren't familiar already...
 
 **Symmetric encryption** uses the same key to encrypt and decrypt data
 
