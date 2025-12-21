@@ -15,6 +15,8 @@ import {
   Tr,
   UnorderedList,
   useMediaQuery,
+  Box,
+  IconButton,
 } from '@chakra-ui/react'
 import ReactMarkdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
@@ -22,6 +24,86 @@ import rehypeRaw from 'rehype-raw'
 import { Prism as SyntaxHighlighter} from 'react-syntax-highlighter'
 import { coldarkDark } from 'react-syntax-highlighter/dist/cjs/styles/prism'
 import { CodeProps } from "react-markdown/lib/ast-to-react"
+import { useState } from 'react'
+
+// Copy icon component
+const CopyIcon = () => (
+  <svg
+    width="16"
+    height="16"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="2"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+  >
+    <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+  </svg>
+)
+
+// Check icon component
+const CheckIcon = () => (
+  <svg
+    width="16"
+    height="16"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth="2"
+    strokeLinecap="round"
+    strokeLinejoin="round"
+  >
+    <polyline points="20 6 9 17 4 12"></polyline>
+  </svg>
+)
+
+// CodeBlock wrapper with copy functionality
+function CodeBlockWithCopy({ children, language }: { children: string, language: string }) {
+  const [copied, setCopied] = useState(false)
+
+  const handleCopy = async () => {
+    await navigator.clipboard.writeText(children)
+    setCopied(true)
+    setTimeout(() => setCopied(false), 2000)
+  }
+
+  return (
+    <Box position="relative" my={4}>
+      <IconButton
+        aria-label="Copy code"
+        icon={copied ? <CheckIcon /> : <CopyIcon />}
+        size="sm"
+        position="absolute"
+        top={2}
+        right={2}
+        zIndex={1}
+        onClick={handleCopy}
+        colorScheme={copied ? "green" : "gray"}
+        variant="ghost"
+        _hover={{ bg: 'whiteAlpha.200' }}
+      />
+      <SyntaxHighlighter
+        language={language}
+        PreTag="div"
+        style={{
+          ...coldarkDark,
+          'code[class*="language-"]': {
+            ...coldarkDark['code[class*="language-"]'],
+            fontFamily: '"JetBrains Mono", monospace',
+          },
+          'pre[class*="language-"]': {
+            ...coldarkDark['pre[class*="language-"]'],
+            fontFamily: '"JetBrains Mono", monospace',
+          }
+        }}
+      >
+        {children}
+      </SyntaxHighlighter>
+    </Box>
+  )
+}
 
 export default function BlogContent({ markdown }: { markdown: string }) {
   const [isLessThan780px] = useMediaQuery('(max-width: 780px)');
@@ -66,24 +148,9 @@ export default function BlogContent({ markdown }: { markdown: string }) {
           code({ node, inline, className, children, ...props } : CodeProps) {
             const match = /language-(\w+)/.exec(className || '')
             return !inline && match ? (
-              <SyntaxHighlighter
-                language={match[1]}
-                PreTag="div"
-                {...props}
-                style={{
-                  ...coldarkDark,
-                  'code[class*="language-"]': {
-                    ...coldarkDark['code[class*="language-"]'],
-                    fontFamily: '"JetBrains Mono", monospace',
-                  },
-                  'pre[class*="language-"]': {
-                    ...coldarkDark['pre[class*="language-"]'],
-                    fontFamily: '"JetBrains Mono", monospace',
-                  }
-                }}
-              >
+              <CodeBlockWithCopy language={match[1]}>
                 {String(children).replace(/\n$/, '')}
-              </SyntaxHighlighter>
+              </CodeBlockWithCopy>
             ) : (
               <code className={className} {...props}>
                 {children}
