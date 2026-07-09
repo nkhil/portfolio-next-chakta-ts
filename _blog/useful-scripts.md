@@ -41,3 +41,11 @@ the `kill` command requires a process ID. If you're trying to quit Docker, but c
 ```bash
 pkill docker
 ```
+
+## Filter utun interfaces
+
+This command displays a couple of lines for each utun entry.
+
+```bash
+ifconfig | grep -A 2 utun
+```
