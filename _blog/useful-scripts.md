@@ -49,3 +49,12 @@ This command displays a couple of lines for each utun entry.
 ```bash
 ifconfig | grep -A 2 utun
 ```
+
+## Hyperfine
+
+Benchmarking CLI tool. [Hyperfine on github](https://github.com/sharkdp/hyperfine)
+
+```bash
+  hyperfine --runs 5 <your-command>
+  hyperfine --warmup 3 'grep -R TODO *'
+```
