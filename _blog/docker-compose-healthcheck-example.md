@@ -70,6 +70,7 @@ volumes:
   data:
 
 ```
+[Here](https://gist.github.com/nkhil/28fbf84b69f58316a7e8682e95c018d0) is a Github gist in case its easier.
 
 > Using CMD-SHELL runs the command configured as a string using the container's default shell (/bin/sh for Linux)
 
