@@ -1,4 +1,5 @@
 import {
+  Code,
   Container,
   Divider,
   Heading,
@@ -152,9 +153,20 @@ export default function BlogContent({ markdown }: { markdown: string }) {
                 {String(children).replace(/\n$/, '')}
               </CodeBlockWithCopy>
             ) : (
-              <code className={className} {...props}>
+              <Code
+                className={className}
+                bg="whiteAlpha.200"
+                px={1.5}
+                py={0.5}
+                borderRadius="md"
+                fontFamily='"JetBrains Mono", monospace'
+                fontSize="0.9em"
+                wordBreak="break-word"
+                whiteSpace="pre-wrap"
+                {...props}
+              >
                 {children}
-              </code>
+              </Code>
             )
           },
           table: (props) => (
