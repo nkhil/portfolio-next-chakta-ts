@@ -21,9 +21,9 @@ This is the step where we use [Stevo's AI blocklist](https://github.com/Stevoisi
 
 Instructions are provided [on their Github page](https://github.com/Stevoisiak/Stevos-AI-Blocklist#installation) but here it is again:
 
-Visit your addons page (or paste this into your address bar: 'about:addons'), click on the three dots and click 'Preferences'.
+Visit your addons page (or paste this into your address bar: `about:addons`), click on the three dots and click 'Preferences'.
 
-Click on the 'Filter list' tab, which should look something like so:
+Click on the 'Filter lists' tab, which should look something like so:
 
 ![uBlock origin settings](/images/blog/ublock-origin/01.png)
 
@@ -33,7 +33,7 @@ Scroll down and click on 'Import'
 
 Paste the URL from Stevo's AI Blocklist here. At the time of writing, this is:
 
-*https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist.txt*
+`https://raw.githubusercontent.com/Stevoisiak/Stevos-AI-Blocklist/refs/heads/main/GenAI-Blocklist.txt`
 
 You should now see a 'Apply changes' button above
 
