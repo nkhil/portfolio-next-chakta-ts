@@ -32,3 +32,9 @@ Parallel processing implies using multiple resources to do multiple tasks
 Taking our example of a cook working on an english breakfast from earlier, we now have a cook per food i.e. a person cooking the eggs, someone tending to the mushrooms, another taking care of the sausages and yet another perfecting the beans. In this case, we can increase the throughout and speed of cooking our english breakfast meal.
 
 ![parallel processing cook illustration](/images/blog/concurrent-and-parallel-processing/parallel-cook.png)
+
+### References:
+
+- [geeksforgeeks.org/operating-systems/difference-between-concurrency-and-parallelism/](https://www.geeksforgeeks.org/operating-systems/difference-between-concurrency-and-parallelism/)
+- [stevedafer.medium.com/in-a-nutshell-is-nodejs-single-threaded-parallelism-vs-concurrency-a8241312e837](https://stevedafer.medium.com/in-a-nutshell-is-nodejs-single-threaded-parallelism-vs-concurrency-a8241312e837)
+- [r/programming/comments/nfzw29/concurrency_vs_parallelism](https://www.reddit.com/r/programming/comments/nfzw29/concurrency_vs_parallelism/)
