@@ -1,6 +1,6 @@
 ---
 path: "/disable-copilot-commit-messages"
-date: "06/07/2026"
+date: "01/08/2026"
 title: "How to disable copilot commit messages"
 posttype: "blog"
 category: "javascript"
