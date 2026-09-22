@@ -6,6 +6,11 @@ export type BlogPost = {
 
 export const featuredBlogPosts: Array<BlogPost> = [
   {
+    id: 'DF253341-24D3-49F4-BDF8-F822D6F36C06',
+    title: 'Breaking down the .well-known/jwks response',
+    path: 'blog/well-known-jwks-response-explanation'
+  },
+  {
     title: 'A practical guide to envelope encryption',
     path: '/blog/envelope-encryption',
     id: '0201974F-0239-460A-BF69-829D278A9586',
@@ -38,6 +43,11 @@ export const featuredBlogPosts: Array<BlogPost> = [
 ]
 
 export const blogPosts: Array<BlogPost> = [
+  {
+    id: 'DF253341-24D3-49F4-BDF8-F822D6F36C06',
+    title: 'Breaking down the .well-known/jwks response',
+    path: 'blog/well-known-jwks-response-explanation'
+  },
   {
     id: '01c9f237-b32e-4bde-9c2c-54a5e583bd1f',
     title: 'Examples of closures in JavaScript',
@@ -122,5 +132,5 @@ export const blogPosts: Array<BlogPost> = [
     id: 'da65eb85-40d4-44a2-a367-88b9502c7f46',
     title: 'Testing stdout in Node.js using Jest',
     path: '/blog/testing-stdout-in-node-js-jest'
-  }
+  },
 ]
