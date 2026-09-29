@@ -20,3 +20,8 @@ Book by Emily Bender and Alex Hanna. [Read more here](https://thecon.ai/)
 ## - Sex, AI, and the Apocalypse
 
 Some more context around the rationalist / effective altruism movement. [Read this post](https://www.iankduncan.com/personal/2026-09-16-sex-ai-and-the-apocalypse)
+
+## - Jim Chanos & Gary Marcus: Circular AI Financing, The Agentic Economy & Doomsday Scenarios
+
+[Check out the podcast here](https://www.youtube.com/watch?v=g9KdLg9sTX4)
+
